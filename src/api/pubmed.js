@@ -15,7 +15,18 @@ const TARGET_JOURNALS = [
 
 // Broader query to catch papers that might not explicitly use the word "knee" in the title/abstract
 // but mention specific knee structures or procedures.
-const KNEE_SURGERY_QUERY = '("knee"[Title/Abstract] OR "anterior cruciate ligament"[Title/Abstract] OR "ACL"[Title/Abstract] OR "meniscus"[Title/Abstract] OR "meniscal"[Title/Abstract] OR "patellofemoral"[Title/Abstract] OR "patella"[Title/Abstract] OR "tibial"[Title/Abstract] OR "femoral"[Title/Abstract])';
+const KNEE_SURGERY_QUERY =
+  '("knee"[Title/Abstract] ' +
+  'OR "anterior cruciate ligament"[Title/Abstract] OR "ACL"[Title/Abstract] ' +
+  'OR "posterior cruciate ligament"[Title/Abstract] OR "PCL"[Title/Abstract] ' +
+  'OR "medial collateral ligament"[Title/Abstract] OR "posterolateral corner"[Title/Abstract] ' +
+  'OR "meniscus"[Title/Abstract] OR "meniscal"[Title/Abstract] ' +
+  'OR "patellofemoral"[Title/Abstract] OR "patella"[Title/Abstract] OR "patellar"[Title/Abstract] OR "MPFL"[Title/Abstract] ' +
+  'OR "trochlear"[Title/Abstract] OR "trochleoplasty"[Title/Abstract] ' +
+  'OR "tibial plateau"[Title/Abstract] OR "tibial tubercle"[Title/Abstract] ' +
+  'OR "distal femur"[Title/Abstract] OR "distal femoral"[Title/Abstract] ' +
+  'OR "total knee"[Title/Abstract] OR "TKA"[Title/Abstract] OR "UKA"[Title/Abstract] ' +
+  'OR "unicompartmental"[Title/Abstract] OR "high tibial osteotomy"[Title/Abstract] OR "HTO"[Title/Abstract])';
 
 export async function fetchRecentPapers(startDate, endDate) {
   // Build the query

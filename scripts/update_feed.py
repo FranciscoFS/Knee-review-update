@@ -29,6 +29,7 @@ RESPONSE_SCHEMA = {
         "type": "OBJECT",
         "properties": {
             "id": {"type": "STRING"},
+            "is_knee_related": {"type": "BOOLEAN"},
             "study_type": {"type": "STRING"},
             "evidence_level": {
                 "type": "STRING",
@@ -64,6 +65,7 @@ RESPONSE_SCHEMA = {
         },
         "required": [
             "id",
+            "is_knee_related",
             "study_type",
             "evidence_level",
             "relevance_score",
@@ -88,7 +90,19 @@ TARGET_JOURNALS = [
     '"J Am Acad Orthop Surg"[Journal]'
 ]
 
-KNEE_SURGERY_QUERY = '("knee"[Title/Abstract] OR "anterior cruciate ligament"[Title/Abstract] OR "ACL"[Title/Abstract] OR "meniscus"[Title/Abstract] OR "meniscal"[Title/Abstract] OR "patellofemoral"[Title/Abstract] OR "patella"[Title/Abstract] OR "tibial"[Title/Abstract] OR "femoral"[Title/Abstract])'
+KNEE_SURGERY_QUERY = (
+    '("knee"[Title/Abstract] '
+    'OR "anterior cruciate ligament"[Title/Abstract] OR "ACL"[Title/Abstract] '
+    'OR "posterior cruciate ligament"[Title/Abstract] OR "PCL"[Title/Abstract] '
+    'OR "medial collateral ligament"[Title/Abstract] OR "posterolateral corner"[Title/Abstract] '
+    'OR "meniscus"[Title/Abstract] OR "meniscal"[Title/Abstract] '
+    'OR "patellofemoral"[Title/Abstract] OR "patella"[Title/Abstract] OR "patellar"[Title/Abstract] OR "MPFL"[Title/Abstract] '
+    'OR "trochlear"[Title/Abstract] OR "trochleoplasty"[Title/Abstract] '
+    'OR "tibial plateau"[Title/Abstract] OR "tibial tubercle"[Title/Abstract] '
+    'OR "distal femur"[Title/Abstract] OR "distal femoral"[Title/Abstract] '
+    'OR "total knee"[Title/Abstract] OR "TKA"[Title/Abstract] OR "UKA"[Title/Abstract] '
+    'OR "unicompartmental"[Title/Abstract] OR "high tibial osteotomy"[Title/Abstract] OR "HTO"[Title/Abstract])'
+)
 
 def categorize_paper_fallback(title):
     lower_title = title.lower()
@@ -159,6 +173,7 @@ def fetch_pubmed_details_and_abstracts(ids):
     return papers
 
 def _apply_fallback_fields(paper, summary_msg):
+    paper['is_knee_related'] = True
     paper['ai_summary'] = summary_msg
     paper['ai_relevance'] = 5
     paper['ai_study_type'] = "Unknown Study Type"
@@ -193,6 +208,7 @@ Analyze each paper's title and abstract for a practicing knee surgeon. Be clinic
 
 Return a JSON array with one object per input paper, preserving the exact input "id":
 - "id": exact paper ID string.
+- "is_knee_related": boolean. Set true ONLY if the paper's primary focus is knee surgery/pathology (knee joint, ACL/PCL/MCL/LCL/ALL/PLC, meniscus, patellofemoral, knee cartilage, knee osteotomy, TKA/UKA, distal femur or tibial plateau around the knee, or a combined hip-and-knee study with substantial knee-specific outcomes). Set false if the paper is primarily about the hip (THA, FAI, femoral neck/head, acetabulum), ankle/foot, shoulder, spine, diaphyseal shaft fractures, or non-knee topics that only mention the knee in passing.
 - "study_type": concise design label (e.g. "Randomized Controlled Trial", "Systematic Review & Meta-analysis", "Prospective Cohort", "Retrospective Cohort", "Case-Control", "Cadaveric Biomechanical", "Animal / Basic Science", "Technical Note", "Case Report").
 - "evidence_level": AAOS/JBJS level ("Level I", "Level II", "Level III", "Level IV", "Level V", "Basic Science", or "N/A").
 - "relevance_score": integer 1-10 measuring actual clinical and scientific relevance to a knee surgeon—NOT just study design (evidence_level already captures study design). Do NOT cap or penalize biomechanical, cadaveric, or basic-science studies solely for study type, and do NOT automatically award 8-10 to routine clinical cohorts or meta-analyses with weak/incremental conclusions. Use the full 1-10 scale:
@@ -295,6 +311,7 @@ def analyze_with_gemini(papers):
                     if cat_id not in CATEGORY_LABELS:
                         cat_id = 'other'
 
+                    p['is_knee_related'] = bool(result.get('is_knee_related', True))
                     p['ai_study_type'] = str(result.get('study_type') or 'Unknown')
                     p['ai_evidence_level'] = str(result.get('evidence_level') or 'N/A')
                     p['ai_relevance'] = score
@@ -317,7 +334,12 @@ def analyze_with_gemini(papers):
         if i + batch_size < len(papers):
             time.sleep(13)
 
-    return papers
+    filtered_papers = [p for p in papers if p.get('is_knee_related', True) is not False]
+    excluded_count = len(papers) - len(filtered_papers)
+    if excluded_count > 0:
+        print(f"Excluded {excluded_count} non-knee papers based on AI filter.")
+
+    return filtered_papers
 
 
 def build_email_html(papers, end_str):
