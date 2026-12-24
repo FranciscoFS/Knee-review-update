@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-24",
+    "file": "feed_2026-12-24.json",
+    "label": "Week of Dec 24, 2026"
+  },
+  {
     "date": "2026-12-20",
     "file": "feed_2026-12-20.json",
     "label": "Week of Dec 20, 2026"
