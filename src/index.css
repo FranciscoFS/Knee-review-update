@@ -150,6 +150,31 @@ a:hover {
   box-shadow: var(--shadow-md);
 }
 
+.paper-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.paper-card-top .paper-journal {
+  margin-bottom: 0;
+}
+
+.relevance-pill {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.15rem 0.5rem;
+  border-radius: 9999px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.relevance-pill.high { background: #dcfce7; color: #166534; }
+.relevance-pill.mid { background: #fef3c7; color: #92400e; }
+.relevance-pill.low { background: #f1f5f9; color: #475569; }
+
 .paper-journal {
   font-size: 0.75rem;
   text-transform: uppercase;
@@ -157,6 +182,13 @@ a:hover {
   letter-spacing: 0.05em;
   color: var(--primary);
   margin-bottom: 0.5rem;
+}
+
+.paper-study-meta {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #6b21a8;
+  margin-bottom: 0.25rem;
 }
 
 .paper-title {
@@ -207,6 +239,7 @@ a:hover {
 .paper-category.meniscus { background: #fef3c7; color: #92400e; }
 .paper-category.arthroplasty { background: #e0e7ff; color: #3730a3; }
 .paper-category.cartilage { background: #dcfce7; color: #166534; }
+.paper-category.patellofemoral { background: #f3e8ff; color: #6b21a8; }
 
 .loading-state, .empty-state {
   text-align: center;
@@ -398,4 +431,46 @@ a:hover {
   margin-top: 0.5rem;
   padding-top: 1rem;
   border-top: 1px solid #f5d0fe;
+}
+
+.ai-section {
+  margin-top: 0.9rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid #f5d0fe;
+  font-size: 0.92rem;
+  color: #4a044e;
+  line-height: 1.5;
+}
+
+.ai-section-title {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 700;
+  color: #86198f;
+  margin-bottom: 0.35rem;
+  font-size: 0.88rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.ai-findings-list {
+  padding-left: 1.25rem;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.ai-implication p {
+  margin: 0;
+}
+
+.ai-limitations .ai-section-title {
+  color: #92400e;
+}
+
+.ai-limitations p {
+  margin: 0;
+  color: #78350f;
 }

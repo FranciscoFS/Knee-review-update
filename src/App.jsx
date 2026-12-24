@@ -1,8 +1,14 @@
 import { useState, useEffect } from 'react';
 import { fetchRecentPapers, fetchAbstract } from './api/pubmed';
 import { categorizePaper } from './utils/categorize';
-import { subDays, format } from 'date-fns';
-import { Search, ExternalLink, Calendar as CalendarIcon, RefreshCw, X, Sparkles, BookOpen, Activity } from 'lucide-react';
+import { subDays } from 'date-fns';
+import { ExternalLink, Calendar as CalendarIcon, RefreshCw, X, Sparkles, BookOpen, Activity, Award, AlertTriangle, CheckCircle2, Stethoscope } from 'lucide-react';
+
+function getRelevanceTier(score) {
+  if (score >= 8) return 'high';
+  if (score >= 5) return 'mid';
+  return 'low';
+}
 
 function App() {
   const [papers, setPapers] = useState([]);
@@ -19,24 +25,14 @@ function App() {
   const [abstractText, setAbstractText] = useState('');
   const [loadingAbstract, setLoadingAbstract] = useState(false);
 
-  // Date states
-  const [startDate, setStartDate] = useState(format(subDays(new Date(), 7), 'yyyy-MM-dd'));
-  const [endDate, setEndDate] = useState(format(new Date(), 'yyyy-MM-dd'));
-  
   // Category filter
   const [selectedCategory, setSelectedCategory] = useState('all');
   const [sortBy, setSortBy] = useState('relevance');
 
-  // Local AI execution state
-  const [isLocalhost, setIsLocalhost] = useState(false);
+  const isLocalhost =
+    window.location.hostname === 'localhost' ||
+    window.location.hostname === '127.0.0.1';
   const [runningLocalScript, setRunningLocalScript] = useState(false);
-
-  useEffect(() => {
-    // Check if running on localhost to show the dev button
-    if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
-      setIsLocalhost(true);
-    }
-  }, []);
 
   const loadAiFeed = async (filename = 'weekly_feed.json') => {
     setLoading(true);
@@ -62,7 +58,9 @@ function App() {
     setError(null);
     setIsAiFeed(false);
     try {
-      const results = await fetchRecentPapers(new Date(startDate), new Date(endDate));
+      const end = new Date();
+      const start = subDays(end, 7);
+      const results = await fetchRecentPapers(start, end);
       
       const categorized = results.map(p => ({
         ...p,
@@ -71,6 +69,7 @@ function App() {
       
       setPapers(categorized);
     } catch (err) {
+      console.error("Error loading live papers:", err);
       setError("Failed to fetch papers. Please try again.");
     } finally {
       setLoading(false);
@@ -89,13 +88,66 @@ function App() {
         }
       }
     } catch (err) {
-      console.log("No feed history found yet.");
+      console.log("No feed history found yet.", err);
     }
   };
 
   useEffect(() => {
-    // On first load, load the static AI feed and history index
-    loadHistoryIndex().then(() => loadAiFeed());
+    let cancelled = false;
+
+    async function init() {
+      try {
+        const historyRes = await fetch(`${import.meta.env.BASE_URL}data/feed_history.json?t=${new Date().getTime()}`);
+        if (!cancelled && historyRes.ok) {
+          const historyData = await historyRes.json();
+          if (!cancelled) {
+            setFeedHistory(historyData);
+            if (historyData.length > 0) {
+              setSelectedFeedFile(historyData[0].file);
+            }
+          }
+        }
+      } catch (err) {
+        console.log("No feed history found yet.", err);
+      }
+
+      try {
+        const feedRes = await fetch(`${import.meta.env.BASE_URL}data/weekly_feed.json?t=${new Date().getTime()}`);
+        if (!feedRes.ok) throw new Error("Feed not generated yet");
+        const data = await feedRes.json();
+        if (!cancelled) {
+          setIsAiFeed(true);
+          setPapers(data);
+        }
+      } catch (err) {
+        console.log("No AI feed found, falling back to live fetch", err);
+        if (!cancelled) {
+          setIsAiFeed(false);
+          try {
+            const end = new Date();
+            const start = subDays(end, 7);
+            const results = await fetchRecentPapers(start, end);
+            if (!cancelled) {
+              setPapers(results.map(p => ({ ...p, category: categorizePaper(p.title) })));
+            }
+          } catch (liveErr) {
+            console.error("Error loading live papers:", liveErr);
+            if (!cancelled) {
+              setError("Failed to fetch papers. Please try again.");
+            }
+          }
+        }
+      } finally {
+        if (!cancelled) {
+          setLoading(false);
+        }
+      }
+    }
+
+    init();
+    return () => {
+      cancelled = true;
+    };
   }, []);
 
   const handleFeedChange = (e) => {
@@ -112,20 +164,17 @@ function App() {
       const data = await res.json();
       if (data.success) {
         alert("Script executed successfully! Reloading feed...");
+        await loadHistoryIndex();
         await loadAiFeed(); // Reload the feed to show new data
       } else {
         alert(`Failed to run script: ${data.error}`);
       }
     } catch (err) {
+      console.error("Error contacting local server:", err);
       alert("Error contacting local server. Make sure you are running 'npm run dev'.");
     } finally {
       setRunningLocalScript(false);
     }
-  };
-
-  const handleSearch = (e) => {
-    e.preventDefault();
-    loadLivePapers();
   };
 
   const openModal = async (paper) => {
@@ -253,33 +302,49 @@ function App() {
 
       {!loading && !error && sortedPapers.length > 0 && (
         <div className="papers-grid">
-          {sortedPapers.map(paper => (
-            <div 
-              className="paper-card clickable" 
-              key={paper.id} 
-              onClick={() => openModal(paper)}
-            >
-              <div className="paper-journal">{paper.journal}</div>
-              <h3 className="paper-title">{paper.title}</h3>
-              <div className="paper-authors">{paper.authors}</div>
-              
-              {paper.ai_summary && (
-                <div className="paper-ai-preview">
-                  <strong>Takeaway:</strong> {paper.ai_summary}
+          {sortedPapers.map(paper => {
+            const hasEvidence = paper.ai_evidence_level && paper.ai_evidence_level !== 'N/A';
+            const hasStudyType = paper.ai_study_type && !['Unknown', 'Unknown Study Type'].includes(paper.ai_study_type);
+            const studyMeta = [hasEvidence ? paper.ai_evidence_level : null, hasStudyType ? paper.ai_study_type : null]
+              .filter(Boolean)
+              .join(' · ');
+
+            return (
+              <div 
+                className="paper-card clickable" 
+                key={paper.id} 
+                onClick={() => openModal(paper)}
+              >
+                <div className="paper-card-top">
+                  <div className="paper-journal">{paper.journal}</div>
+                  {typeof paper.ai_relevance === 'number' && (
+                    <span className={`relevance-pill ${getRelevanceTier(paper.ai_relevance)}`}>
+                      {paper.ai_relevance}/10
+                    </span>
+                  )}
                 </div>
-              )}
-              
-              <div className="paper-footer">
-                <div className="paper-date">
-                  <CalendarIcon size={14} />
-                  {paper.date}
+                <h3 className="paper-title">{paper.title}</h3>
+                <div className="paper-authors">{paper.authors}</div>
+                {studyMeta && <div className="paper-study-meta">{studyMeta}</div>}
+                
+                {paper.ai_summary && (
+                  <div className="paper-ai-preview">
+                    <strong>Takeaway:</strong> {paper.ai_summary}
+                  </div>
+                )}
+                
+                <div className="paper-footer">
+                  <div className="paper-date">
+                    <CalendarIcon size={14} />
+                    {paper.date}
+                  </div>
+                  <span className={`paper-category ${paper.category.id}`}>
+                    {paper.category.label}
+                  </span>
                 </div>
-                <span className={`paper-category ${paper.category.id}`}>
-                  {paper.category.label}
-                </span>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       )}
 
@@ -306,12 +371,49 @@ function App() {
                       <BookOpen size={16} />
                       <span><strong>Study Type:</strong> {selectedPaper.ai_study_type}</span>
                     </div>
+                    {selectedPaper.ai_evidence_level && selectedPaper.ai_evidence_level !== 'N/A' && (
+                      <div className="ai-stat">
+                        <Award size={16} />
+                        <span><strong>Evidence:</strong> {selectedPaper.ai_evidence_level}</span>
+                      </div>
+                    )}
                     <div className="ai-stat">
                       <Activity size={16} />
-                      <span><strong>Relevance Score:</strong> {selectedPaper.ai_relevance}/10</span>
+                      <span><strong>Relevance:</strong> {selectedPaper.ai_relevance}/10</span>
                     </div>
                   </div>
                   <p className="ai-summary"><strong>Clinical Takeaway:</strong> {selectedPaper.ai_summary}</p>
+                  {Array.isArray(selectedPaper.ai_key_findings) && selectedPaper.ai_key_findings.length > 0 && (
+                    <div className="ai-section">
+                      <div className="ai-section-title">
+                        <CheckCircle2 size={15} />
+                        Key Findings
+                      </div>
+                      <ul className="ai-findings-list">
+                        {selectedPaper.ai_key_findings.map((finding, idx) => (
+                          <li key={idx}>{finding}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                  {selectedPaper.ai_clinical_implication && (
+                    <div className="ai-section ai-implication">
+                      <div className="ai-section-title">
+                        <Stethoscope size={15} />
+                        Clinical Implication
+                      </div>
+                      <p>{selectedPaper.ai_clinical_implication}</p>
+                    </div>
+                  )}
+                  {selectedPaper.ai_limitations && (
+                    <div className="ai-section ai-limitations">
+                      <div className="ai-section-title">
+                        <AlertTriangle size={15} />
+                        Limitations / Caveats
+                      </div>
+                      <p>{selectedPaper.ai_limitations}</p>
+                    </div>
+                  )}
                 </div>
               )}
               
