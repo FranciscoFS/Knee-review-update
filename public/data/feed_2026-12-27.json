@@ -1,0 +1,273 @@
+[
+  {
+    "id": "43219253",
+    "title": "The 2026 formal EU-Asian consensus on the management of meniscus ramp lesions and root tears: An ESSKA-APKASS initiative. Part I. Ramp lesions.",
+    "authors": "Pujol N, Kim SH, Menetrey J, Kuroda R, Beaufils P, Becker R, Calanna F, Devitt B, Hirschmann A, Mitrousias V, Moatshe G, Mogos S, Perelli S, Piontek T, Robinson J, Thaunat M, Chernchujit B, Chung KS, Hatayama K, Hoshino Y, Kim SJ, Koga H, Pardiwala D, Wang JH, Yung P, Zhang H, Lee SH",
+    "journal": "Knee Surg Sports Traumatol Arthrosc",
+    "date": "2026 Dec 21",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43219253/",
+    "abstract": "1. Knee Surg Sports Traumatol Arthrosc. 2026 Dec 21. doi: 10.1002/ksa.70687.\nOnline  ahead of print.\n\nThe 2026 formal EU-Asian consensus on the management of meniscus ramp lesions \nand root tears: An ESSKA-APKASS initiative. Part I. Ramp lesions.\n\nPujol N(1), Kim SH(2), Menetrey J(3)(4), Kuroda R(5), Beaufils P(6), Becker \nR(7), Calanna F(8), Devitt B(9), Hirschmann A(10)(11), Mitrousias V(12), Moatshe \nG(13)(14)(15), Mogos S(16), Perelli S(17), Piontek T(18), Robinson J(19), \nThaunat M(20), Chernchujit B(21), Chung KS(22), Hatayama K(23), Hoshino Y(5), \nKim SJ(24), Koga H(25), Pardiwala D(26), Wang JH(27)(28), Yung P(29), Zhang \nH(30), Lee SH(31).\n\n\n\nPURPOSE: Ramp lesions are longitudinal tears of the posteromedial attachment of \nthe posterior horn of the medial meniscus (PHMM), most often associated with \nanterior cruciate ligament (ACL) injuries. The aim of this European Union-Asian \nformal consensus was to combine a systematic literature search and clinical \nexpertise to provide unified, updated recommendations for the diagnosis, \nassessment and management of ramp lesions in skeletally mature patients.\nMETHODS: This European Society of Sports Traumatology, Knee Surgery and \nArthroscopy (ESSKA)-APKASS initiative followed the ESSKA formal consensus \nmethodology. Four chairpersons and one advisor coordinated two Steering Groups \n(13 European and 13 Asia-Pacific members: orthopaedic surgeons, musculoskeletal \nradiologists and sports medicine practitioners), which established the \nquestions, searched the literature, proposed the statements and assigned the \ngrades of recommendation. Two independent Rating Groups (21 European and 20 \nAsian raters) then rated each statement on a 9-point Likert scale. A final peer \nreview was performed by a reader group nominated by the national affiliated \nsocieties of 15 countries.\nRESULTS: Twenty-two questions were initially drafted; 4 overlapped with another \nquestion and were merged with it, leaving 18 questions and 21 statements. None \nreceived a Grade A, 3 a Grade B, 11 a Grade C and 7 a Grade D. The overall \nmedian and mean ratings were 8 (range, 5-9) and 8.2\u2009\u00b1\u20090.1/9, and agreement was \nrelative for all 18 question-statement pairs. Ramp lesions are most accurately \ndiagnosed by routine arthroscopic exploration of the posteromedial compartment, \nwith systematic probing, during all ACL reconstructions. Magnetic resonance \nimaging sensitivity is variable. The management of stable ramp lesions remains \ndebated; unstable ramp lesions \u226515\u2009mm should be repaired, and no repair \ntechnique has been demonstrated to be superior.\nCONCLUSION: Ramp lesions are clinically relevant and are frequently missed when \nthe posteromedial compartment is not specifically explored. This international \nformal consensus provides updated, structured recommendations for surgeons and \nsports medicine practitioners treating patients with ramp lesions during ACL \nreconstruction.\nLEVEL OF EVIDENCE: Level I, formal consensus.\n\n\u00a9 2026 The Author(s). Published by John Wiley and Sons Ltd. on behalf of the \nEuropean Society of Sports Traumatology, Knee Surgery and Arthroscopy (ESSKA) \nand by Elsevier B.V. on behalf of the Asia\u2010Pacific Knee, Arthroscopy, \nArthroplasty, Shoulder and Sports Medicine Society (APKASS).\n\nDOI: 10.1002/ksa.70687\nPMID: 43219253",
+    "is_knee_related": true,
+    "ai_study_type": "Formal Consensus Statement",
+    "ai_evidence_level": "Level V",
+    "ai_relevance": 9,
+    "ai_summary": "This joint ESSKA-APKASS formal consensus combined systematic literature review with input from 26 steering members, 41 raters, and national societies across 15 countries to produce 21 statements on medial meniscus ramp lesions in skeletally mature patients. Overall agreement was high (median 8/9, range 5-9; mean 8.2 \u00b1 0.1/9), recommending routine arthroscopic posteromedial compartment exploration with probing during all ACL reconstructions and repair of unstable ramp lesions >=15 mm.",
+    "ai_key_findings": [
+      "Of 21 final statements (from 18 questions), 0 received Grade A, 3 Grade B, 11 Grade C, and 7 Grade D, with relative agreement for all question-statement pairs.",
+      "MRI sensitivity for ramp lesions is variable; routine posteromedial arthroscopic visualization and systematic probing during ACL reconstruction is the most accurate diagnostic method.",
+      "Unstable ramp lesions >=15 mm should be repaired with no proven superior repair technique, whereas optimal management of stable ramp lesions remains debated."
+    ],
+    "ai_clinical_implication": "Routinely visualize and probe the posteromedial compartment during every ACL reconstruction rather than relying on preoperative MRI alone, and repair unstable ramp lesions measuring >=15 mm.",
+    "ai_limitations": "Low underlying evidence quality with zero Grade A and only three Grade B recommendations (18 of 21 statements are Grade C or D); classified as Level V expert consensus under AAOS/JBJS criteria despite the authors' Level I designation.",
+    "category": {
+      "id": "meniscus",
+      "label": "Meniscus"
+    }
+  },
+  {
+    "id": "43239663",
+    "title": "Particulated costal allocartilage-augmented microfracture improves magnetic resonance imaging-based repair and yields more hyaline-like repair tissue in patients aged 50 years or older with or without high tibial osteotomy: A multicenter randomised controlled trial.",
+    "authors": "Chung K, Chae DS, Chung JY, Lee JK, Park YB, Park DY, Chung JH, Lee HH, Cha YJ, Kim SH",
+    "journal": "Knee Surg Sports Traumatol Arthrosc",
+    "date": "2026 Dec 24",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43239663/",
+    "abstract": "1. Knee Surg Sports Traumatol Arthrosc. 2026 Dec 24. doi: 10.1002/ksa.70763.\nOnline  ahead of print.\n\nParticulated costal allocartilage-augmented microfracture improves magnetic \nresonance imaging-based repair and yields more hyaline-like repair tissue in \npatients aged 50 years or older with or without high tibial osteotomy: A \nmulticenter randomised controlled trial.\n\nChung K(1)(2), Chae DS(3), Chung JY(4), Lee JK(5), Park YB(6), Park DY(4), Chung \nJH(7), Lee HH(3), Cha YJ(8), Kim SH(1)(9).\n\n\n\nPURPOSE: This study aimed to compare structural, arthroscopic, histologic and \nclinical outcomes of particulated costal allocartilage-augmented microfracture \nwith those of microfracture alone in patients aged 50-65 years.\nMETHODS: Sixty-one patients with symptomatic focal full-thickness knee cartilage \ndefects were randomly assigned 1:1 to particulated costal \nallocartilage-augmented microfracture or microfracture alone. Concomitant high \ntibial osteotomy (HTO) was permitted for varus malalignment. The primary outcome \nwas magnetic resonance imaging (MRI)-based repair quality at 48 weeks, assessed \nusing the Magnetic Resonance Observation of Cartilage Repair Tissue (MOCART) \nscore. Secondary outcomes included second-look arthroscopic scores, \nInternational Cartilage Repair Society (ICRS)-II histologic grading, repair \ntissue phenotype, type II collagen immunostaining and patient-reported outcome \nmeasures (PROMs).\nRESULTS: Fifty-nine patients (augmentation, n\u2009=\u200928; microfracture alone, n\u2009=\u200931) \nwere included in the modified intention-to-treat population (mean age, 59.4 \nyears; 74.6% women), of whom 71% underwent concomitant HTO. The total MOCART \nscore was significantly higher with augmentation (52.3\u2009\u00b1\u200911.2 vs. 42.4\u2009\u00b1\u200911.2; \np\u2009=\u20090.001), consistently after adjustment for HTO, with superior scores for \nintegration to the border zone, surface of the repair tissue and subchondral \nlamina. Total ICRS Cartilage Repair Assessment and Oswestry Arthroscopy Scores \ndid not differ between groups. Among 42 patients with available biopsy \nspecimens, none of the ICRS-II parameters differed significantly between groups, \nwhereas the distribution of cartilage phenotypes differed significantly \n(p\u2009=\u20090.027), with predominantly hyaline cartilage-like tissue in 57.1% of the \naugmentation group and 19.0% of the microfracture-alone group. The type II \ncollagen-positive area was also greater with augmentation (20.8\u2009\u00b1\u200916.5% vs. \n1.7\u2009\u00b1\u20093.5% with microfracture alone; p\u2009<\u20090.001).\nCONCLUSIONS: In patients aged 50-65 years with symptomatic focal full-thickness \nknee cartilage defects, particulated costal allocartilage augmentation resulted \nin superior MRI-based structural repair, a higher proportion of predominantly \nhyaline cartilage-like repair tissue, and greater type II collagen-positive area \nat 48 weeks, without significant between-group differences in overall \nmacroscopic repair quality or PROM scores.\nLEVEL OF EVIDENCE: Level I, therapeutic.\n\n\u00a9 2026 European Society of Sports Traumatology, Knee Surgery and Arthroscopy.\n\nDOI: 10.1002/ksa.70763\nPMID: 43239663",
+    "is_knee_related": true,
+    "ai_study_type": "Randomized Controlled Trial",
+    "ai_evidence_level": "Level I",
+    "ai_relevance": 8,
+    "ai_summary": "This multicenter RCT randomized 61 patients aged 50-65 years (59 analyzed; mean age 59.4 years, 74.6% women; 71% with concomitant HTO) with symptomatic focal full-thickness knee cartilage defects to particulated costal allocartilage-augmented microfracture (n=28) versus microfracture alone (n=31). At 48 weeks, augmentation yielded significantly higher total MOCART scores (52.3 \u00b1 11.2 vs. 42.4 \u00b1 11.2; p=0.001), more predominantly hyaline-like tissue on biopsy (57.1% vs. 19.0%; p=0.027), and greater type II collagen-positive area (20.8 \u00b1 16.5% vs. 1.7 \u00b1 3.5%; p<0.001), without significant differences in macroscopic scores or PROMs.",
+    "ai_key_findings": [
+      "Total MOCART score at 48 weeks was superior with costal allocartilage augmentation (52.3 \u00b1 11.2 vs. 42.4 \u00b1 11.2; p=0.001), persisting after adjustment for concomitant HTO.",
+      "In 42 patients with biopsies, predominantly hyaline cartilage-like phenotype was more frequent with augmentation (57.1% vs. 19.0%; p=0.027), with greater type II collagen-positive area (20.8 \u00b1 16.5% vs. 1.7 \u00b1 3.5%; p<0.001).",
+      "No significant between-group differences were observed in second-look macroscopic scores (ICRS Cartilage Repair Assessment, Oswestry Arthroscopy Score), individual ICRS-II parameters, or PROMs."
+    ],
+    "ai_clinical_implication": "In patients aged 50-65 years undergoing cartilage repair (frequently with HTO), particulated costal allocartilage augmentation improves structural MRI and histologic repair quality at 48 weeks, though clinical superiority over microfracture alone remains unproven.",
+    "ai_limitations": "Short 48-week follow-up is insufficient to determine durability or clinical PROM divergence, and biopsies were available in only 42 of 59 analyzed patients.",
+    "category": {
+      "id": "cartilage",
+      "label": "Cartilage"
+    }
+  },
+  {
+    "id": "43230929",
+    "title": "Low graft rerupture and revision rates at mid- to long-term follow-up after combined anterior cruciate ligament reconstruction and lateral extra-articular tenodesis in athletes: A systematic review and meta-analysis.",
+    "authors": "Ade-Conde M, Kamel L, Khandor A, Sritharan P, Hali K, Macciacchera M, Daud A, Abouali J",
+    "journal": "Knee Surg Sports Traumatol Arthrosc",
+    "date": "2026 Dec 23",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43230929/",
+    "abstract": "1. Knee Surg Sports Traumatol Arthrosc. 2026 Dec 23. doi: 10.1002/ksa.70770.\nOnline  ahead of print.\n\nLow graft rerupture and revision rates at mid- to long-term follow-up after \ncombined anterior cruciate ligament reconstruction and lateral extra-articular \ntenodesis in athletes: A systematic review and meta-analysis.\n\nAde-Conde M(1), Kamel L(1), Khandor A(2), Sritharan P(3), Hali K(3), \nMacciacchera M(4), Daud A(3), Abouali J(3).\n\n\n\nPURPOSE: To evaluate mid- to long-term clinical outcomes and sport participation \nafter primary anterior cruciate ligament reconstruction (ACLR) with lateral \nextra-articular tenodesis (LET) in athletic populations.\nMETHODS: MEDLINE, PubMed and Embase were searched from inception to 6 October \n2026. Studies reporting outcomes at a mean or median follow-up of \u22655 years after \nprimary ACLR with LET in explicitly identified athletic or pivoting-sport \npopulations were included. Graft rerupture, revision ACLR, residual Grade\u2009\u2265\u20092 \npivot shift and anterior laxity were pooled using random-effects meta-analysis. \nComparative graft failure was summarized using risk ratios (RRs) and \npatient-reported outcomes were summarized using sample-size-weighted means.\nRESULTS: Nineteen studies were included, with a weighted mean follow-up of 7.1 \nyears (range: 5.0-24.0). Weighted mean age was 23.6 years, and 80.9% of patients \nwere male. Across five studies, pooled graft rerupture was 4.0% (95% confidence \ninterval [CI]: 2.7%-5.7%) at a weighted follow-up of 9.7 years. Across nine \nstudies, pooled revision ACLR was 5.0% (95% CI, 2.8%-9.0%) at a weighted \nfollow-up of 9.1 years. Residual Grade \u22652 pivot shift was 1.6% (95% CI: \n0.5%-4.8%), and weighted mean side-to-side anterior laxity was 1.4\u2009mm (range: \n0.2-2.2\u2009mm). Weighted mean postoperative Lysholm, subjective International Knee \nDocumentation Commitee and Tegner Activity Scale scores were 92.2, 88.3 and 6.4, \nrespectively. No statistically significant difference in study-defined clinical \ngraft failure was observed between ACLR with LET and isolated ACLR (RR: 0.32, \n95% CI: 0.04-2.70; I2\u2009=\u200962.1%).\nCONCLUSION: Primary ACLR with LET demonstrated pooled graft rerupture and \nrevision rates of 4.0% and 5.0% at weighted follow-ups of 9.7 and 9.1 years, \nrespectively, alongside favourable knee stability and functional outcomes in \nathletes. These findings provide useful long-term outcome estimates to guide \npatient counselling and surgical decision making in athletic populations. \nHowever, comparative evidence remains inconclusive regarding whether LET reduces \nlong-term graft failure relative to isolated ACLR.\nLEVEL OF EVIDENCE: Level IV.\n\n\u00a9 2026 European Society of Sports Traumatology, Knee Surgery and Arthroscopy.\n\nDOI: 10.1002/ksa.70770\nPMID: 43230929",
+    "is_knee_related": true,
+    "ai_study_type": "Systematic Review & Meta-analysis",
+    "ai_evidence_level": "Level IV",
+    "ai_relevance": 8,
+    "ai_summary": "This systematic review and meta-analysis of 19 studies (weighted mean follow-up 7.1 years, range 5.0-24.0; mean age 23.6 years; 80.9% male) evaluated mid- to long-term outcomes after primary ACLR combined with lateral extra-articular tenodesis (LET) in athletic/pivoting-sport populations. Pooled graft rerupture was 4.0% (95% CI 2.7%-5.7%) at 9.7 years and revision ACLR was 5.0% (95% CI 2.8%-9.0%) at 9.1 years, though pooled comparative clinical graft failure versus isolated ACLR was not statistically significant (RR 0.32, 95% CI 0.04-2.70; I2=62.1%).",
+    "ai_key_findings": [
+      "Pooled graft rerupture rate was 4.0% (95% CI 2.7%-5.7%; 5 studies, weighted follow-up 9.7 years) and revision ACLR rate was 5.0% (95% CI 2.8%-9.0%; 9 studies, weighted follow-up 9.1 years).",
+      "Residual Grade \u22652 pivot shift occurred in 1.6% (95% CI 0.5%-4.8%), with weighted mean side-to-side anterior laxity of 1.4 mm, Lysholm 92.2, IKDC 88.3, and Tegner 6.4.",
+      "Comparative meta-analysis showed no statistically significant reduction in graft failure versus isolated ACLR (RR 0.32, 95% CI 0.04-2.70; I2=62.1%)."
+    ],
+    "ai_clinical_implication": "Use these durable mid- to long-term failure benchmarks (4% rerupture, 5% revision at ~9 years) when counseling pivoting-sport athletes regarding primary ACLR with LET, while recognizing comparative long-term superiority remains inconclusive.",
+    "ai_limitations": "Predominantly Level IV observational data with substantial heterogeneity (I2=62.1%), wide confidence intervals for comparative risk ratio, and heavily male cohort (80.9%).",
+    "category": {
+      "id": "acl",
+      "label": "ACL"
+    }
+  },
+  {
+    "id": "43240442",
+    "title": "Distal superficial medial collateral ligament avulsions are rarely isolated lesions: Injury patterns and radiological features of this underestimated lesion.",
+    "authors": "Adravanti FM, Bini L, Lucidi GA, Mok YR, Zaffagnini S, Grassi A",
+    "journal": "Knee",
+    "date": "2026 Dec 23",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43240442/",
+    "abstract": "1. Knee. 2026 Dec 23;64:104728. doi: 10.1016/j.knee.2026.104728. Online ahead of \nprint.\n\nDistal superficial medial collateral ligament avulsions are rarely isolated \nlesions: Injury patterns and radiological features of this underestimated \nlesion.\n\nAdravanti FM(1), Bini L(2), Lucidi GA(3), Mok YR(4), Zaffagnini S(3), Grassi \nA(3).\n\n\n\nBACKGROUND: Tibial avulsions of the superficial medial collateral ligament \n(sMCL) represent an underreported injury, frequently associated with high-energy \ntrauma and concomitant knee lesions. When the pes anserinus tendons interpose \nbetween the torn ligament ends, a 'Stener-like' lesion occurs, which may prevent \nhealing and lead to persistent valgus instability. This study aimed to analyze \nthe associated lesions, injury patterns, and radiological features of distal \nsMCL avulsions in a single-center cohort.\nMETHODS: In this retrospective study, the surgical records of a tertiary \northopedic center were reviewed to identify patients who underwent tibial \nreinsertion of the sMCL between January 2021 and December 2025. Demographics, \ninjury mechanism, concomitant lesions and magnetic resonance imaging (MRI) \npattern according to the Taketomi classification were recorded.\nRESULTS: Thirty-three patients (mean age 22.3\u202f\u00b1\u202f11.4\u202fyears) were included. \nExcluding meniscal tears, concomitant injuries were present in 31 patients \n(93.9%), including anterior cruciate ligament (ACL) rupture in 27 (81.8%). On \nMRI (n\u202f=\u202f30), nine lesions were classified as Taketomi type I, 20 as type II, \nand one as type III; two lesions classified as type I on MRI were found to be \ntype II intraoperatively. Twenty-five patients (75.8%) underwent surgery within \n1\u202fmonth from injury, while eight (24.2%) underwent surgery after conservative \ntreatment for persistent valgus instability.\nCONCLUSIONS: Distal sMCL avulsions are rarely isolated injuries. In this \nsurgical series, they were mostly associated with ACL rupture and frequently \npresented as Stener-like lesions, which may be underestimated on MRI. \nComparative studies with clinical outcomes are needed to define surgical \nindications.\n\nCopyright \u00a9 2026 The Authors. Published by Elsevier B.V. All rights reserved.\n\nDOI: 10.1016/j.knee.2026.104728\nPMID: 43240442\n\nConflict of interest statement: Declaration of competing interest The authors \ndeclare the following financial interests/personal relationships which may be \nconsidered as potential competing interests: S. Zaffagnini is a paid consultant \nfor DePuy Synthes and Johnson & Johnson. A. Grassi is an unpaid consultant for \nDePuy Synthes and Smith & Nephew. The remaining authors declare that they have \nno known competing financial interests or personal relationships that could have \nappeared to influence the work reported in this paper. None of the disclosed \nrelationships are related to the subject matter of this study.",
+    "is_knee_related": true,
+    "ai_study_type": "Retrospective Case Series",
+    "ai_evidence_level": "Level IV",
+    "ai_relevance": 7,
+    "ai_summary": "In this single-center retrospective surgical series of 33 patients (mean age 22.3 \u00b1 11.4 years) undergoing tibial reinsertion of distal superficial medial collateral ligament (sMCL) avulsions, concomitant non-meniscal injuries occurred in 31 patients (93.9%), including ACL rupture in 27 (81.8%). On preoperative MRI (n=30), 20 lesions were Taketomi type II (Stener-like) and 9 were type I, with 2 type I lesions reclassified as type II intraoperatively; 24.2% (n=8) required surgery after failed conservative care for persistent valgus instability.",
+    "ai_key_findings": [
+      "Concomitant injuries (excluding meniscal tears) were present in 31/33 patients (93.9%), with ACL rupture in 27/33 (81.8%).",
+      "On MRI (n=30), lesions were Taketomi type I in 9, type II in 20, and type III in 1; 2 MRI-graded type I tears were confirmed as Stener-like (type II) intraoperatively.",
+      "Twenty-five patients (75.8%) underwent surgery within 1 month, while 8 (24.2%) had delayed surgery after failed conservative treatment for persistent valgus instability."
+    ],
+    "ai_clinical_implication": "Maintain a high index of suspicion for ACL tears and Stener-like pes anserinus interposition when evaluating distal sMCL avulsions, recognizing that MRI can underestimate displacement.",
+    "ai_limitations": "Small retrospective single-center surgical cohort (n=33) with selection bias, no nonoperative control group, and no reported clinical or radiographic outcomes.",
+    "category": {
+      "id": "other",
+      "label": "General Knee"
+    }
+  },
+  {
+    "id": "43240441",
+    "title": "Clinical outcomes after combined anterior cruciate and medial collateral ligament reconstruction using quadriceps tendon and semitendinosus autografts: A retrospective case series with minimum 2-year follow up.",
+    "authors": "Civinini A, Pettinari F, Muro AD, Civinini R, Matassi F",
+    "journal": "Knee",
+    "date": "2026 Dec 24",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43240441/",
+    "abstract": "1. Knee. 2026 Dec 24;64:104730. doi: 10.1016/j.knee.2026.104730. Online ahead of \nprint.\n\nClinical outcomes after combined anterior cruciate and medial collateral \nligament reconstruction using quadriceps tendon and semitendinosus autografts: A \nretrospective case series with minimum 2-year follow up.\n\nCivinini A(1), Pettinari F(2), Muro AD(2), Civinini R(2), Matassi F(2).\n\n\n\nBACKGROUND: Combined anterior cruciate ligament (ACL) and medial collateral \nligament (MCL) injuries remain challenging, and the optimal graft strategy for \nsimultaneous reconstruction continues to be debated. The purpose of this study \nwas to evaluate clinical and stability outcomes after simultaneous ACL and MCL \nreconstruction using a quadriceps tendon autograft for the ACL and an \nipsilateral semitendinosus autograft for the MCL.\nMETHODS: Prospectively collected data from 49 consecutive patients (29 males, 20 \nfemales; mean age 36.8\u202fyears) undergoing simultaneous ACL-MCL reconstruction \nwere retrospectively analyzed. Outcomes included the International Knee \nDocumentation Committee (IKDC) subjective score, Lysholm score, Tegner activity \nlevel, range of motion, KT-2000 arthrometer assessment, and valgus stress \nradiographs. Mean follow up was 42\u202fmonths.\nRESULTS: Mean medial knee opening decreased from 8.2\u202f\u00b1\u202f1.1\u202fmm to 0.74\u202f\u00b1\u202f0.92\u202fmm, \nand mean KT-2000 side-to-side difference from 8.4\u202f\u00b1\u202f1.6\u202fmm to 0.7\u202f\u00b1\u202f0.9\u202fmm (both \nP\u202f<\u202f0.01). Anteromedial rotatory instability was present in 35 patients (71%) \npreoperatively and in none at final follow up. The IKDC subjective score \nimproved from 42.8\u202f\u00b1\u202f11.0 to 88.1\u202f\u00b1\u202f7.8, and the Lysholm score from 54.2\u202f\u00b1\u202f12.6 \nto 91.4\u202f\u00b1\u202f6.9 (both P\u202f<\u202f0.01). Tegner activity level was maintained (6.1\u202f\u00b1\u202f1.4 \nvs. 5.9\u202f\u00b1\u202f1.5; P\u202f>\u202f0.05). No graft rupture or revision surgery occurred.\nCONCLUSION: In this case series, combined ACL-MCL reconstruction using \nquadriceps tendon and semitendinosus autografts was associated with significant \nimprovements in anterior, valgus, and anteromedial rotatory stability, with \nfavorable functional outcomes at a mean follow up of 42\u202fmonths.\n\nCopyright \u00a9 2026 The Author(s). Published by Elsevier B.V. All rights reserved.\n\nDOI: 10.1016/j.knee.2026.104730\nPMID: 43240441\n\nConflict of interest statement: Declaration of competing interest The authors \ndeclare that they have no known competing financial interests or personal \nrelationships that could have appeared to influence the work reported in this \npaper.",
+    "is_knee_related": true,
+    "ai_study_type": "Retrospective Case Series",
+    "ai_evidence_level": "Level IV",
+    "ai_relevance": 7,
+    "ai_summary": "This retrospective analysis of prospectively collected data evaluated 49 consecutive patients (mean age 36.8 years) undergoing simultaneous ACL and MCL reconstruction using quadriceps tendon autograft (ACL) and ipsilateral semitendinosus autograft (MCL) at a mean follow-up of 42 months. Medial knee opening decreased from 8.2 \u00b1 1.1 mm to 0.74 \u00b1 0.92 mm and KT-2000 side-to-side difference from 8.4 \u00b1 1.6 mm to 0.7 \u00b1 0.9 mm (both P<0.01), with resolution of anteromedial rotatory instability in all 35 affected patients (71% preoperatively) and no graft ruptures or revisions.",
+    "ai_key_findings": [
+      "Mean medial opening improved from 8.2 \u00b1 1.1 mm to 0.74 \u00b1 0.92 mm, and KT-2000 side-to-side difference improved from 8.4 \u00b1 1.6 mm to 0.7 \u00b1 0.9 mm (both P<0.01).",
+      "IKDC subjective scores improved from 42.8 \u00b1 11.0 to 88.1 \u00b1 7.8 and Lysholm scores from 54.2 \u00b1 12.6 to 91.4 \u00b1 6.9 (both P<0.01), while Tegner activity was maintained (6.1 \u00b1 1.4 vs. 5.9 \u00b1 1.5; P>0.05).",
+      "Anteromedial rotatory instability resolved completely (71% preoperatively to 0% at final follow-up), with zero graft ruptures or revision surgeries."
+    ],
+    "ai_clinical_implication": "Simultaneous quadriceps tendon ACL and ipsilateral semitendinosus MCL autograft reconstruction is a viable single-stage option that restores anterior, valgus, and anteromedial rotatory stability without hamstring depletion for the ACL.",
+    "ai_limitations": "Non-comparative retrospective case series (n=49) without a control graft strategy and only mid-term (mean 42-month) follow-up.",
+    "category": {
+      "id": "acl",
+      "label": "ACL"
+    }
+  },
+  {
+    "id": "43222812",
+    "title": "Return to sport following high tibial osteotomy: a systematic review with meta-analysis.",
+    "authors": "O'Donnell C, Dadah H, Masteva H, Liang J, McDonald S, Bin Abd Razak HR",
+    "journal": "Knee",
+    "date": "2026 Dec 21",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43222812/",
+    "abstract": "1. Knee. 2026 Dec 21;64:104727. doi: 10.1016/j.knee.2026.104727. Online ahead of \nprint.\n\nReturn to sport following high tibial osteotomy: a systematic review with \nmeta-analysis.\n\nO'Donnell C(1), Dadah H(2), Masteva H(3), Liang J(4), McDonald S(5), Bin Abd \nRazak HR(6).\n\n\n\nBACKGROUND: High tibial osteotomy (HTO) is increasingly used in younger, active \npatients for whom return to sport (RTS) is prioritised. Surgeons lack \nquantitative evidence to guide pre-operative counselling because the literature \nis inconsistent. This review characterises RTS reporting heterogeneity and \nquantifies post-operative change in patient-reported activity and function \noutcomes following HTO.\nMETHODS: Systematic review following PRISMA 2020 guidelines, prospectively \nregistered on PROSPERO (CRD420251131204). PubMed, Embase and CINAHL were \nsearched from inception to March 2026 for studies reporting RTS and/or Tegner \nActivity Scale or International Knee Documentation Committee (IKDC) scores \nfollowing HTO. Concomitant procedures, case series and bilateral HTO were \nexcluded. Random-effects meta-analysis (REML) was used.\nRESULTS: 35 studies (2367 patients) were included. IKDC improved significantly \n(seven studies; pooled MD 29.39, 95% CI 18.94-39.83, p\u202f<\u202f0.0001, I2\u202f=\u202f98.6%; 95% \nprediction interval 0.13 to 58.65), exceeding the MCID of 12.5 points in 6 of 7 \nstudies. Tegner improved significantly (14 studies; pooled MD 0.89, 95% CI \n0.33-1.44, p\u202f=\u202f0.0018; I2\u202f=\u202f98.3%; 95% prediction interval -1.23 to 3.01), just \nbelow the 1.0-point threshold but within published MCID estimates (0.5 to 0.9). \nThe threshold was reached only in an exploratory subgroup aged <50\u202fyears (MD \n1.05, 95% CI 0.40-1.71). Nine studies reported a binary RTS rate (61.2-100%, \ncrude mean 82.3%), but heterogeneity in RTS definition, denominator and \ntimepoint precluded pooling.\nCONCLUSION: HTO produces statistically significant improvements in IKDC and \nTegner scores, with IKDC exceeding the MCID in 6 of 7 studies. Inconsistent RTS \nreporting limits comparability; a consensus RTS definition is recommended.\n\nCopyright \u00a9 2026 Elsevier B.V. All rights reserved.\n\nDOI: 10.1016/j.knee.2026.104727\nPMID: 43222812\n\nConflict of interest statement: Declaration of competing interest The authors \ndeclare that they have no known competing financial interests or personal \nrelationships that could have appeared to influence the work reported in this \npaper.",
+    "is_knee_related": true,
+    "ai_study_type": "Systematic Review & Meta-analysis",
+    "ai_evidence_level": "Level III",
+    "ai_relevance": 7,
+    "ai_summary": "This PRISMA meta-analysis of 35 studies (2,367 patients) evaluating isolated high tibial osteotomy (HTO) found significant postoperative improvements in IKDC (pooled MD 29.39, 95% CI 18.94-39.83; p < 0.0001) and Tegner Activity Scale scores (pooled MD 0.89, 95% CI 0.33-1.44; p = 0.0018). Nine studies reported binary return-to-sport (RTS) rates ranging from 61.2% to 100% (crude mean 82.3%), though extreme heterogeneity precluded formal pooling of RTS rates.",
+    "ai_key_findings": [
+      "IKDC exceeded the 12.5-point MCID in 6 of 7 studies (pooled MD 29.39; I2 = 98.6%; 95% prediction interval 0.13 to 58.65).",
+      "Tegner improved by MD 0.89 (14 studies; I2 = 98.3%; 95% PI -1.23 to 3.01), falling within published MCID estimates (0.5-0.9), and reached MD 1.05 (95% CI 0.40-1.71) in patients aged <50 years.",
+      "Binary RTS rates ranged from 61.2% to 100% (crude mean 82.3% across 9 studies), with inconsistent definitions preventing quantitative pooling."
+    ],
+    "ai_clinical_implication": "Use these pooled IKDC and Tegner gains\u2014particularly the 1.05-point Tegner increase in patients under 50\u2014for preoperative counseling after isolated HTO while tempering promises on specific RTS timelines.",
+    "ai_limitations": "Very high statistical heterogeneity (I2 >98% for both IKDC and Tegner), wide prediction intervals, and non-standardized RTS definitions, denominators, and timepoints across included studies.",
+    "category": {
+      "id": "other",
+      "label": "General Knee"
+    }
+  },
+  {
+    "id": "43222811",
+    "title": "Evaluation of bone tunnel position after anterior cruciate ligament reconstruction using high-resolution three-dimensional T1-weighted magnetic resonance imaging: A comparison with computed tomography.",
+    "authors": "Ishihata C, Katakura M, Nakamura T, Ozeki N, Nakagawa Y, Hoshino T, Amemiya M, An JS, Hasegawa S, Kiuchi S, Sekiya I, Koga H",
+    "journal": "Knee",
+    "date": "2026 Dec 21",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43222811/",
+    "abstract": "1. Knee. 2026 Dec 21;64:104720. doi: 10.1016/j.knee.2026.104720. Online ahead of \nprint.\n\nEvaluation of bone tunnel position after anterior cruciate ligament \nreconstruction using high-resolution three-dimensional T1-weighted magnetic \nresonance imaging: A comparison with computed tomography.\n\nIshihata C(1), Katakura M(2), Nakamura T(1), Ozeki N(3), Nakagawa Y(4), Hoshino \nT(5), Amemiya M(4), An JS(5), Hasegawa S(1), Kiuchi S(6), Sekiya I(3), Koga \nH(1).\n\n\n\nPURPOSE: To determine whether femoral and tibial bone tunnel positions measured \nusing the quadrant method on postoperative high-resolution three-dimensional \nT1-weighted MRI (3D-T1WI) are clinically equivalent to those measured on \ncomputed tomography (CT) after double-bundle anterior cruciate ligament \nreconstruction (ACLR).\nMETHODS: Fifteen patients who underwent primary double-bundle anterior cruciate \nligament reconstruction were prospectively enrolled, and 13 were included in the \nfinal analysis. All patients underwent postoperative 3D-T1WI and 3D CT within \n7\u202fdays of each other. Two blinded orthopaedic surgeons independently measured \nthe positions of the anteromedial bundle and posterolateral bundle tunnels using \nthe quadrant method. The primary outcome was clinical equivalence between CT- \nand MRI-derived measurements. Equivalence was concluded when the two-sided 95% \nconfidence interval (CI) of the CT-MRI difference lay entirely within the \nprespecified equivalence margin of \u00b15%. Agreement was additionally evaluated \nusing Bland-Altman analysis, and intra- and inter-rater reliability were \nassessed using intraclass correlation coefficients (ICCs).\nRESULTS: All CT-MRI differences met the prespecified equivalence criterion. In \nthe primary analysis, all 95% CI bounds were within \u00b11.2%, well inside the \nprespecified \u00b15% equivalence margin. Bland-Altman analysis showed minimal bias \n(-0.23% to\u202f+0.47%) with 95% limits of agreement within \u00b12.7%. Intra-rater ICCs \nranged from 0.768 to 0.990 and inter-rater ICCs from 0.657 to 0.942.\nCONCLUSIONS: High-resolution 3D-T1WI provides measurements clinically equivalent \nto CT for assessing bone tunnel positions after double-bundle ACLR. This \nradiation-free imaging technique enables reliable postoperative assessment while \nsimultaneously evaluating soft tissue structures, supporting its potential use \nas an alternative to CT for postoperative follow up.\n\nCopyright \u00a9 2026 The Author(s). Published by Elsevier B.V. All rights reserved.\n\nDOI: 10.1016/j.knee.2026.104720\nPMID: 43222811\n\nConflict of interest statement: Declaration of competing interest The authors \ndeclare that they have no known competing financial interests or personal \nrelationships that could have appeared to influence the work reported in this \npaper.",
+    "is_knee_related": true,
+    "ai_study_type": "Prospective Diagnostic Study",
+    "ai_evidence_level": "Level II",
+    "ai_relevance": 7,
+    "ai_summary": "In 13 patients evaluated with both high-resolution 3D T1-weighted MRI (3D-T1WI) and 3D CT within 7 days after primary double-bundle ACL reconstruction, two blinded surgeons found MRI-derived quadrant tunnel measurements clinically equivalent to CT. All 95% CI bounds for CT-MRI differences fell within \u00b11.2% (well inside the prespecified \u00b15% margin), with minimal Bland-Altman bias (-0.23% to +0.47%) and good-to-excellent reliability.",
+    "ai_key_findings": [
+      "All CT-MRI differences achieved equivalence with 95% CI bounds within \u00b11.2% (prespecified margin \u00b15%) and Bland-Altman 95% limits of agreement within \u00b12.7%.",
+      "Intra-rater ICCs ranged from 0.768 to 0.990 and inter-rater ICCs from 0.657 to 0.942 across anteromedial and posterolateral bundle tunnels."
+    ],
+    "ai_clinical_implication": "Where high-resolution 3D-T1WI sequences are available, surgeons can substitute MRI for postoperative CT to verify ACL tunnel position without ionizing radiation while concurrently assessing graft and soft tissues.",
+    "ai_limitations": "Very small sample size (15 enrolled, 13 analyzed) restricted to primary double-bundle ACL reconstruction, limiting generalizability to single-bundle or revision settings with hardware artifact.",
+    "category": {
+      "id": "acl",
+      "label": "ACL"
+    }
+  },
+  {
+    "id": "43227530",
+    "title": "Baseline MRI bone marrow lesion severity predicts medial joint space loss and rapid structural progression over 48\u202fmonths in early knee osteoarthritis.",
+    "authors": "Samie D, Chaudhry AK, Javaid J, Brown NM",
+    "journal": "Knee",
+    "date": "2026 Dec 22",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43227530/",
+    "abstract": "1. Knee. 2026 Dec 22;64:104725. doi: 10.1016/j.knee.2026.104725. Online ahead of \nprint.\n\nBaseline MRI bone marrow lesion severity predicts medial joint space loss and \nrapid structural progression over 48\u202fmonths in early knee osteoarthritis.\n\nSamie D(1), Chaudhry AK(2), Javaid J(1), Brown NM(3).\n\n\n\nBACKGROUND: Bone marrow lesions (BMLs) reflect subchondral bone pathology and \nhave been associated with structural progression of knee osteoarthritis (OA). \nThe association of baseline medial-compartment BML severity with medial joint \nspace width (JSW) loss and rapid structural progression over 48\u202fmonths warrants \nfurther characterization in knees with Kellgren-Lawrence (KL) grades 0-2.\nSTUDY DESIGN: We conducted a post hoc secondary analysis of prospectively \ncollected Osteoarthritis Initiative (OAI) data. Knees with baseline KL grade \u22642, \nmedial semi-quantitative BML scoring, and medial JSW measurements at baseline \nand 48-month follow-up were included (1225 knees from 1088 participants). Knees \nwere stratified by a five-region composite medial BML severity score into five \ngroups. The primary outcome was 48-month change in medial JSW. Rapid progression \nwas defined as JSW loss of at least 1.0\u202fmm. Models accounted for \nparticipant-level clustering and were adjusted for KL grade, age, sex, BMI, \nbaseline medial JSW, and MRI reading project, with sensitivity analyses \nrestricted to KL 0-1 knees.\nRESULTS: Higher baseline medial BML severity was independently associated with \ngreater JSW narrowing (\u03b2 -0.133\u202fmm per severity point; 95% CI -0.187 to -0.079; \nP\u202f<\u202f0.001). Adjusted odds ratios for rapid progression versus BML 0 were 2.40 \n(95% CI 1.59-3.62) for BML 1, 2.40 (1.37-4.21) for BML 2, 1.96 (0.68-5.70) for \nBML 3, and 7.33 (2.36-22.73) for BML \u22654. The category pattern was not monotonic, \nand uncertainty was substantial in the upper groups. The association with \ncontinuous JSW change persisted in KL 0-1 sensitivity analyses.\nCONCLUSION: Baseline medial-compartment BML severity was independently \nassociated with medial JSW loss and with higher odds of rapid structural \nprogression in several BML categories among knees with KL grades 0-2. These \nexploratory associations warrant further study; their utility for individual \nrisk prediction and clinical decision-making remains unestablished.\n\nCopyright \u00a9 2026 Elsevier B.V. All rights reserved.\n\nDOI: 10.1016/j.knee.2026.104725\nPMID: 43227530\n\nConflict of interest statement: Declaration of competing interest The authors \ndeclare that they have no known competing financial interests or personal \nrelationships that could have appeared to influence the work reported in this \npaper.",
+    "is_knee_related": true,
+    "ai_study_type": "Post Hoc Cohort Analysis",
+    "ai_evidence_level": "Level II",
+    "ai_relevance": 6,
+    "ai_summary": "In this post hoc analysis of 1,225 early osteoarthritic knees (KL grades 0-2; 1,088 participants) from the Osteoarthritis Initiative, higher baseline composite medial bone marrow lesion (BML) severity independently predicted greater 48-month medial joint space width (JSW) loss (beta -0.133 mm per point, 95% CI -0.187 to -0.079; P < 0.001). Severe BML burden (score >=4) was associated with markedly elevated odds of rapid progression (JSW loss >=1.0 mm; adjusted OR 7.33, 95% CI 2.36-22.73), though odds ratios across intermediate categories were non-monotonic.",
+    "ai_key_findings": [
+      "Higher baseline medial BML severity independently correlated with continuous 48-month medial JSW narrowing (beta -0.133 mm per point; P < 0.001), including in KL 0-1 sensitivity analyses.",
+      "Adjusted ORs for rapid progression (>=1.0 mm JSW loss) vs BML 0 were 2.40 (1.59-3.62) for BML 1, 2.40 (1.37-4.21) for BML 2, 1.96 (0.68-5.70) for BML 3, and 7.33 (2.36-22.73) for BML >=4."
+    ],
+    "ai_clinical_implication": "Surgeons can recognize high baseline medial BML burden on MRI as a marker for elevated structural progression risk in KL 0-2 knees, though these data are not yet validated for individual surgical decision-making.",
+    "ai_limitations": "Post hoc secondary analysis of OAI data with non-monotonic odds ratios across intermediate BML categories and wide confidence intervals in the upper severity groups (BML 3 and >=4).",
+    "category": {
+      "id": "cartilage",
+      "label": "Cartilage"
+    }
+  },
+  {
+    "id": "43230917",
+    "title": "Translation, cross-cultural adaptation and validation of the Simplified Chinese version of the Simple Knee Value.",
+    "authors": "Sun Y, Wang W, Peng Y, Zhou L, Ngoyi DMAM, Sulistiawan F, Pailh\u00e9 R, Carrozzo A, Huang W, Cavaignac E, Li K",
+    "journal": "Knee Surg Sports Traumatol Arthrosc",
+    "date": "2026 Dec 23",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43230917/",
+    "abstract": "1. Knee Surg Sports Traumatol Arthrosc. 2026 Dec 23. doi: 10.1002/ksa.70764.\nOnline  ahead of print.\n\nTranslation, cross-cultural adaptation and validation of the Simplified Chinese \nversion of the Simple Knee Value.\n\nSun Y(1)(2)(3), Wang W(1)(2)(3), Peng Y(4), Zhou L(5), Ngoyi DMAM(1)(2)(3), \nSulistiawan F(1)(2)(3), Pailh\u00e9 R(6), Carrozzo A(7), Huang W(1)(2)(3), Cavaignac \nE(8), Li K(1)(2)(3).\n\n\n\nPURPOSE: To translate and cross-culturally adapt the Simple Knee Value (SKV), a \nsingle-item patient-reported measure of global knee function, into Simplified \nChinese (SKV-SC) and to evaluate its construct validity, test-retest \nreliability, measurement error, postoperative longitudinal change with \nexploratory responsiveness analyses, known-groups validity, and floor and \nceiling effects in Chinese adults undergoing knee surgery.\nMETHODS: The SKV was translated and culturally adapted according to established \nguidelines using forward translation, synthesis, back translation, expert review \nand pre-testing. In this prospective cohort study, 173 participants were \nincluded: 58 young adult surgical patients, 55 older adult surgical patients and \n60 healthy controls. Patients completed the SKV-SC together with established \nChinese knee patient-reported outcome measures (PROMs) at the first visit, \npreoperatively and 6 months postoperatively. Convergent construct validity was \nassessed against 12 correlation hypotheses (|r/\u03c1|\u2009\u2265\u20090.50 in the expected \ndirection). Test-retest reliability, measurement error, postoperative \nlongitudinal change with post hoc change-score analyses, known-groups validity \nand floor and ceiling effects were also evaluated.\nRESULTS: All 12 post hoc convergent-validity hypotheses were confirmed, with \ncorrelations between the SKV-SC and established PROMs ranging from |r/\u03c1|\u2009=\u20090.616 \nto 0.941 (all p\u2009<\u20090.001). Test-retest reliability was high but remains \nuncertain, because the retest interval was not recorded and clinical stability \nwas not verified: Intraclass correlation coefficient [ICC(2,1)] was 0.953 (95% \nconfidence interval [CI] 0.856-0.997) in young adults and 0.891 (95% CI \n0.819-0.933) in older adults, with 95% LoA of -8.22 to 9.42 and -9.75 to 12.84 \npoints, respectively. SKV-SC scores increased markedly 6 months after surgery in \nboth groups (mean change 42.0 and 48.9 points; both p\u2009<\u20090.001), and change \nscores correlated with change scores of the comparator PROMs \n(|\u03c1|\u2009=\u20090.590-0.914). Patients scored lower than healthy controls (median 30 vs. \n97; p\u2009<\u20090.001), including in age-band-restricted comparisons. No floor or \nceiling effect was observed at baseline. Under the \u226590-point definition adopted \nfrom the original SKV study, however, a postoperative ceiling effect occurred in \nboth young (31/58, 53.4%) and older (11/55, 20.0%) adults; no patient scored the \nmaximum of 100 points, so no ceiling effect was present under the conventional \ndefinition based on the highest attainable score. The SKV-SC was understood by \nall pre-test participants and required only 25.1\u2009\u00b1\u20098.8\u2009s to complete.\nCONCLUSIONS: In Chinese adults undergoing knee surgery, the SKV-SC showed strong \ncorrelations with established knee-specific PROMs and took less than 30\u2009s to \ncomplete. Under the \u226590-point definition, the postoperative ceiling effect \noccurred in both age groups and was more pronounced in young adults, indicating \nlimited discrimination at the upper end of the scale. These findings support its \nuse as a feasible single-item measure for rapid clinical assessment, \npostoperative follow-up and large-scale outcome collection, as a complement to, \nbut not a replacement for, multidimensional knee PROMs.\nLEVEL OF EVIDENCE: N/A.\n\n\u00a9 2026 European Society of Sports Traumatology, Knee Surgery and Arthroscopy.\n\nDOI: 10.1002/ksa.70764\nPMID: 43230917",
+    "is_knee_related": true,
+    "ai_study_type": "Prospective Cohort",
+    "ai_evidence_level": "N/A",
+    "ai_relevance": 5,
+    "ai_summary": "This prospective validation study translated and culturally adapted the single-item Simple Knee Value (SKV) into Simplified Chinese (SKV-SC) across 173 participants (58 young surgical adults, 55 older surgical adults, 60 healthy controls). SKV-SC took 25.1 \u00b1 8.8 seconds to complete, demonstrated strong correlations with established PROMs (|r/\u03c1|=0.616-0.941, all p<0.001), and showed high test-retest ICCs (0.953 young, 0.891 older), though a postoperative ceiling effect under the \u226590-point definition occurred in 53.4% of young and 20.0% of older patients.",
+    "ai_key_findings": [
+      "All 12 post hoc convergent-validity hypotheses were confirmed (|r/\u03c1|=0.616-0.941, p<0.001), with 6-month postoperative mean score gains of 42.0 and 48.9 points (both p<0.001).",
+      "Completion time averaged 25.1 \u00b1 8.8 seconds, with ICC(2,1) of 0.953 (young) and 0.891 (older), and clear discrimination between patients and healthy controls (median 30 vs. 97; p<0.001).",
+      "Under the \u226590-point threshold, postoperative ceiling effects were substantial (31/58 [53.4%] in young adults; 11/55 [20.0%] in older adults), though 0% scored 100."
+    ],
+    "ai_clinical_implication": "SKV-SC is a practical, rapid adjunct to multidimensional PROMs for high-volume Chinese-speaking knee registries, but should not replace detailed knee-specific instruments in young, high-functioning patients.",
+    "ai_limitations": "Test-retest interval was not recorded and clinical stability was unverified during retesting, introducing uncertainty into the reliability estimates; hypotheses were post hoc.",
+    "category": {
+      "id": "other",
+      "label": "General Knee"
+    }
+  },
+  {
+    "id": "43240443",
+    "title": "Normative values of anterior laxity and internal-external rotational knee joint laxity in healthy young adults.",
+    "authors": "Jelen M, Weber D, Kej\u017ear N, Vauhnik R",
+    "journal": "Knee",
+    "date": "2026 Dec 23",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43240443/",
+    "abstract": "",
+    "is_knee_related": true,
+    "ai_study_type": "Unknown (Abstract Unavailable)",
+    "ai_evidence_level": "N/A",
+    "ai_relevance": 3,
+    "ai_summary": "The title indicates a study reporting normative values for anterior laxity and internal-external rotational knee joint laxity in healthy young adults. No abstract text is available to evaluate study design, sample size, measurement devices, or quantitative outcomes.",
+    "ai_key_findings": [
+      "Abstract unavailable; no quantitative laxity values can be extracted.",
+      "Focuses on normative anterior and rotational knee laxity benchmarks in healthy young adults."
+    ],
+    "ai_clinical_implication": "Cannot be applied clinically or used as a reference standard without reviewing the full text and methodology.",
+    "ai_limitations": "Complete absence of abstract data prevents assessment of methodology, instrumentation, and validity.",
+    "category": {
+      "id": "other",
+      "label": "General Knee"
+    }
+  },
+  {
+    "id": "43240444",
+    "title": "Corrigendum to \"Does CD11c\u207aCD29\u207a enrichment improve cartilage regeneration? Insights from an in vitro and ex vivo human chondral defect repair model\" [The Knee 63 (2026) 104611].",
+    "authors": "Ayshath Ruksana C, Aswin M, Parasuraman G, Goyal A, Suresh A, Rebekah G, Kumar MJ, Thomas G, Vinod E",
+    "journal": "Knee",
+    "date": "2026 Dec 24",
+    "link": "https://pubmed.ncbi.nlm.nih.gov/43240444/",
+    "abstract": "1. Knee. 2026 Dec 24;64:104736. doi: 10.1016/j.knee.2026.104736. Online ahead of \nprint.\n\nCorrigendum to \"Does CD11c\u207aCD29\u207a enrichment improve cartilage regeneration? \nInsights from an in vitro and ex vivo human chondral defect repair model\" [The \nKnee 63 (2026) 104611].\n\nAyshath Ruksana C(1), Aswin M(2), Parasuraman G(3), Goyal A(4), Suresh A(5), \nRebekah G(6), Kumar MJ(7), Thomas G(8), Vinod E(9).\n\n\n\nErratum for\n    Knee. 2026 Dec;63:104611. doi: 10.1016/j.knee.2026.104611.\n\nDOI: 10.1016/j.knee.2026.104736\nPMID: 43240444",
+    "is_knee_related": true,
+    "ai_study_type": "Corrigendum / Erratum",
+    "ai_evidence_level": "N/A",
+    "ai_relevance": 1,
+    "ai_summary": "This notice is a published corrigendum for a prior study evaluating CD11c+CD29+ enrichment in an in vitro and ex vivo human chondral defect repair model (The Knee 63, 2026: 104611). No data, specific corrections, or clinical outcomes are provided in the abstract.",
+    "ai_key_findings": [
+      "Erratum notice for Knee. 2026 Dec;63:104611 (doi: 10.1016/j.knee.2026.104611).",
+      "No description of the specific correction or study results is included in the text."
+    ],
+    "ai_clinical_implication": "No clinical application; consult the full corrigendum alongside the original article if referencing its data.",
+    "ai_limitations": "Abstract contains citation metadata only without details of the error or amendment.",
+    "category": {
+      "id": "cartilage",
+      "label": "Cartilage"
+    }
+  }
+]
